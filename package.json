@@ -5,7 +5,8 @@
   "description": "Same-shell Vite production comparison of @vuetify/v0, reka-ui, and @ui-sdk/vue.",
   "scripts": {
     "measure": "node measure.mjs",
-    "measure:wide": "node measure-wide.mjs"
+    "measure:wide": "node measure-wide.mjs",
+    "audit": "node audit.mjs"
   },
   "dependencies": {
     "@nuxt/ui": "4.13.3",

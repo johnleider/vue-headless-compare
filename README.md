@@ -36,6 +36,10 @@ pnpm measure:wide
 
 `ONLY=v0-select,reka-select` limits `measure-wide.mjs` to those fixtures.
 
+`pnpm audit` is a separate pass. It server-renders each overlap control with `renderToString`, then checks role, keyboard, typeahead, and focus return in Chromium. Select and Combobox use the labels Apple, Banana, and Cherry so typeahead has distinct first letters. It is not a timer, and it does not replace the size or mount numbers above. Output is `results/<date>-audit.json`. `ONLY=v0-select` limits that pass too. The packages are the pins in `package.json`.
+
+The 2026-12-30 run is [results/2026-12-30-audit.json](results/2026-12-30-audit.json). Same machine as the table above. `@vuetify/v0` 1.5.0, so the closed-panel change on `dev` is not in it. `renderToString` succeeded for every control except the v0 Combobox, which throws `HTMLElement is not defined` while resolving the popover element. Closed v0 Dialog HTML contains the dialog. Closed v0 Select HTML contains the panel and no options. Reka and UI SDK omit those nodes until open. Keyboard checks passed on all three: checkbox Space, slider arrows, tab arrows plus Home and End, dialog focus in and back on Escape, select typeahead to Banana, and a combobox query `Ban` that leaves Banana. v0 Select opens with nothing highlighted, and the first ArrowDown highlights Apple. Reka and UI SDK open on Apple, and ArrowDown moves to Banana. The UI SDK slider is a native range input, so the row reads that input's value.
+
 ## How a number is taken
 
 Each fixture is its own Vite production build (`minify: esbuild`, no sourcemap, CSS not code-split). Gzip is the sum of per-file gzip sizes. The delta subtracts the Vue-only page from that sum.

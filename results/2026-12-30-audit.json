@@ -1,0 +1,1210 @@
+{
+  "measuredAt": "2026-12-30T01:41:56.172Z",
+  "node": "v26.1.0",
+  "host": "vuetify",
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "logicalCpus": 16,
+  "chrome": "/home/john/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome",
+  "versions": {
+    "vue": "3.5.48",
+    "v0": "1.5.0",
+    "reka": "2.13.1",
+    "sdk": "0.1.0-beta.26",
+    "core": "0.1.0-beta.26"
+  },
+  "note": "renderToString of a closed control, then one Chromium pass. Not a timer. Select and Combobox use Apple, Banana, Cherry. Pins from package.json, not a git branch. A failed check is a recorded outcome. Dialog opens with a trusted click. Other keys go through Playwright.",
+  "rows": [
+    {
+      "name": "v0-button",
+      "lib": "v0",
+      "kind": "button",
+      "ssr": {
+        "ok": true,
+        "bytes": 190,
+        "gzip": 132,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "name is Button",
+          "pass": true,
+          "detail": {
+            "tag": "button",
+            "role": "button",
+            "name": "Button"
+          }
+        },
+        {
+          "name": "button role",
+          "pass": true,
+          "detail": {
+            "tag": "button",
+            "role": "button",
+            "name": "Button"
+          }
+        }
+      ],
+      "roles": [
+        "button"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-button",
+      "lib": "sdk",
+      "kind": "button",
+      "ssr": {
+        "ok": true,
+        "bytes": 101,
+        "gzip": 97,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "name is Button",
+          "pass": true,
+          "detail": {
+            "tag": "button",
+            "role": null,
+            "name": "Button"
+          }
+        },
+        {
+          "name": "button role",
+          "pass": true,
+          "detail": {
+            "tag": "button",
+            "role": null,
+            "name": "Button"
+          }
+        }
+      ],
+      "roles": [],
+      "errors": []
+    },
+    {
+      "name": "v0-checkbox",
+      "lib": "v0",
+      "kind": "checkbox",
+      "ssr": {
+        "ok": true,
+        "bytes": 309,
+        "gzip": 176,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=checkbox",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "unchecked at rest",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "Space checks",
+          "pass": true,
+          "detail": {
+            "start": "false",
+            "after": "true"
+          }
+        }
+      ],
+      "roles": [
+        "checkbox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-checkbox",
+      "lib": "reka",
+      "kind": "checkbox",
+      "ssr": {
+        "ok": true,
+        "bytes": 208,
+        "gzip": 139,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=checkbox",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "unchecked at rest",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "Space checks",
+          "pass": true,
+          "detail": {
+            "start": "false",
+            "after": "true"
+          }
+        }
+      ],
+      "roles": [
+        "checkbox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-checkbox",
+      "lib": "sdk",
+      "kind": "checkbox",
+      "ssr": {
+        "ok": true,
+        "bytes": 436,
+        "gzip": 276,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=checkbox",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "unchecked at rest",
+          "pass": true,
+          "detail": {
+            "start": "false"
+          }
+        },
+        {
+          "name": "Space checks",
+          "pass": true,
+          "detail": {
+            "start": "false",
+            "after": "true"
+          }
+        }
+      ],
+      "roles": [
+        "checkbox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "v0-slider",
+      "lib": "v0",
+      "kind": "slider",
+      "ssr": {
+        "ok": true,
+        "bytes": 581,
+        "gzip": 248,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=slider",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "span"
+          }
+        },
+        {
+          "name": "value bounds",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "span"
+          }
+        },
+        {
+          "name": "ArrowRight raises",
+          "pass": true,
+          "detail": {
+            "start": "40",
+            "raised": "41"
+          }
+        },
+        {
+          "name": "ArrowLeft lowers",
+          "pass": true,
+          "detail": {
+            "raised": "41",
+            "lowered": "40"
+          }
+        }
+      ],
+      "roles": [
+        "group",
+        "slider"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-slider",
+      "lib": "reka",
+      "kind": "slider",
+      "ssr": {
+        "ok": true,
+        "bytes": 701,
+        "gzip": 315,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=slider",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "span"
+          }
+        },
+        {
+          "name": "value bounds",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "span"
+          }
+        },
+        {
+          "name": "ArrowRight raises",
+          "pass": true,
+          "detail": {
+            "start": "40",
+            "raised": "41"
+          }
+        },
+        {
+          "name": "ArrowLeft lowers",
+          "pass": true,
+          "detail": {
+            "raised": "41",
+            "lowered": "40"
+          }
+        }
+      ],
+      "roles": [
+        "slider"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-slider",
+      "lib": "sdk",
+      "kind": "slider",
+      "ssr": {
+        "ok": true,
+        "bytes": 1179,
+        "gzip": 482,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=slider",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "input"
+          }
+        },
+        {
+          "name": "value bounds",
+          "pass": true,
+          "detail": {
+            "now": "40",
+            "min": "0",
+            "max": "100",
+            "tag": "input"
+          }
+        },
+        {
+          "name": "ArrowRight raises",
+          "pass": true,
+          "detail": {
+            "start": "40",
+            "raised": "41"
+          }
+        },
+        {
+          "name": "ArrowLeft lowers",
+          "pass": true,
+          "detail": {
+            "raised": "41",
+            "lowered": "40"
+          }
+        }
+      ],
+      "roles": [
+        "group",
+        "slider"
+      ],
+      "errors": []
+    },
+    {
+      "name": "v0-tabs",
+      "lib": "v0",
+      "kind": "tabs",
+      "ssr": {
+        "ok": true,
+        "bytes": 1189,
+        "gzip": 309,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": true,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "tablist",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "three tabs",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "one selected at rest",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "ArrowRight moves",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Two",
+            "focused": "Two",
+            "panel": "Panel two"
+          }
+        },
+        {
+          "name": "End moves to last",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Three",
+            "focused": "Three",
+            "panel": "Panel three"
+          }
+        },
+        {
+          "name": "Home moves to first",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        }
+      ],
+      "roles": [
+        "tablist",
+        "tab",
+        "tabpanel"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-tabs",
+      "lib": "reka",
+      "kind": "tabs",
+      "ssr": {
+        "ok": true,
+        "bytes": 1525,
+        "gzip": 371,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": true,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "tablist",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "three tabs",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "one selected at rest",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "ArrowRight moves",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Two",
+            "focused": "Two",
+            "panel": "Panel two"
+          }
+        },
+        {
+          "name": "End moves to last",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Three",
+            "focused": "Three",
+            "panel": "Panel three"
+          }
+        },
+        {
+          "name": "Home moves to first",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        }
+      ],
+      "roles": [
+        "tablist",
+        "tab",
+        "tabpanel"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-tabs",
+      "lib": "sdk",
+      "kind": "tabs",
+      "ssr": {
+        "ok": true,
+        "bytes": 1065,
+        "gzip": 289,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": true,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "tablist",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "three tabs",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "one selected at rest",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        },
+        {
+          "name": "ArrowRight moves",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Two",
+            "focused": "Two",
+            "panel": "Panel two"
+          }
+        },
+        {
+          "name": "End moves to last",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "Three",
+            "focused": "Three",
+            "panel": "Panel three"
+          }
+        },
+        {
+          "name": "Home moves to first",
+          "pass": true,
+          "detail": {
+            "list": true,
+            "count": 3,
+            "selected": "One",
+            "focused": "One",
+            "panel": "Panel one"
+          }
+        }
+      ],
+      "roles": [
+        "tablist",
+        "tab",
+        "tabpanel"
+      ],
+      "errors": []
+    },
+    {
+      "name": "v0-dialog",
+      "lib": "v0",
+      "kind": "dialog",
+      "ssr": {
+        "ok": true,
+        "bytes": 558,
+        "gzip": 240,
+        "hasPanel": true,
+        "hasDialog": true,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "closed at rest",
+          "pass": true,
+          "detail": {
+            "before": false
+          }
+        },
+        {
+          "name": "opens a dialog",
+          "pass": true,
+          "detail": {
+            "opened": true
+          }
+        },
+        {
+          "name": "focus enters",
+          "pass": true,
+          "detail": {
+            "inside": true
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "closed": false
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "dialog"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-dialog",
+      "lib": "reka",
+      "kind": "dialog",
+      "ssr": {
+        "ok": true,
+        "bytes": 188,
+        "gzip": 141,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "closed at rest",
+          "pass": true,
+          "detail": {
+            "before": false
+          }
+        },
+        {
+          "name": "opens a dialog",
+          "pass": true,
+          "detail": {
+            "opened": true
+          }
+        },
+        {
+          "name": "focus enters",
+          "pass": true,
+          "detail": {
+            "inside": true
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "closed": false
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [],
+      "errors": []
+    },
+    {
+      "name": "sdk-dialog",
+      "lib": "sdk",
+      "kind": "dialog",
+      "ssr": {
+        "ok": true,
+        "bytes": 189,
+        "gzip": 146,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "closed at rest",
+          "pass": true,
+          "detail": {
+            "before": false
+          }
+        },
+        {
+          "name": "opens a dialog",
+          "pass": true,
+          "detail": {
+            "opened": true
+          }
+        },
+        {
+          "name": "focus enters",
+          "pass": true,
+          "detail": {
+            "inside": true
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "closed": false
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [],
+      "errors": []
+    },
+    {
+      "name": "v0-select",
+      "lib": "v0",
+      "kind": "select",
+      "ssr": {
+        "ok": true,
+        "bytes": 656,
+        "gzip": 304,
+        "hasPanel": true,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "opens options",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "ArrowDown highlights",
+          "pass": true,
+          "detail": {
+            "before": "",
+            "after": "Apple"
+          }
+        },
+        {
+          "name": "typeahead Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox",
+        "listbox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-select",
+      "lib": "reka",
+      "kind": "select",
+      "ssr": {
+        "ok": true,
+        "bytes": 364,
+        "gzip": 208,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "opens options",
+          "pass": true,
+          "detail": {
+            "text": "Apple",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "ArrowDown highlights",
+          "pass": true,
+          "detail": {
+            "before": "Apple",
+            "after": "Banana"
+          }
+        },
+        {
+          "name": "typeahead Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-select",
+      "lib": "sdk",
+      "kind": "select",
+      "ssr": {
+        "ok": true,
+        "bytes": 677,
+        "gzip": 371,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "opens options",
+          "pass": true,
+          "detail": {
+            "text": "Apple",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "ArrowDown highlights",
+          "pass": true,
+          "detail": {
+            "before": "Apple",
+            "after": "Banana"
+          }
+        },
+        {
+          "name": "typeahead Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 3,
+            "texts": [
+              "Apple",
+              "Banana",
+              "Cherry"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus returns",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "v0-combobox",
+      "lib": "v0",
+      "kind": "combobox",
+      "ssr": {
+        "ok": false,
+        "error": "ReferenceError: HTMLElement is not defined\n    at GetterRefImpl._getter (file:///tmp/vue-headless-compare/node_modules/@vuetify/v0/dist/components/Combobox/ComboboxContent.mjs:25:27)\n    at get value (/tmp/vue-headless-compare/node_modules/@vue/reactivity/dist/reactivity.cjs.js:1700:31)\n    at unref (/tmp/vue-headless-compare/node_modules/@vue/reactivity/dist/reactivity.cjs.js:1604:45)\n    at toValue (/tmp/vue-headless-compare/node_modules/@vue/reactivity/dist/reactivity.cjs.js:1607:49)\n    at contentEl.value (file:///tmp/vue-headless-compare/node_modules/@vuetify/v0/dist/composables/usePopover/index.mjs:184:30)\n    at callWithErrorHandling (/tmp/vue-headless-compare/node_modules/@vue/runtime-core/dist/runtime-core.cjs.js:200:33)\n    at callWithAsyncErrorHandling (/tmp/vue-headless-compare/node_modules/@vue/runtime-core/dist/runtime-core.cjs.js:207:17)\n    at baseWatchOptions.call (/tmp/vue-headless-compare/node_modules/@vue/runtime-core/dist/runtime-core.cjs.js:980:47)\n    at ReactiveEffect.getter [as fn] (/tmp/vue-headless-compare/node_modules/@vue/reactivity/dist/reactivity.cjs.js:1899:29)\n    at ReactiveEffect.run (/tmp/vue-headless-compare/node_modules/@vue/reactivity/dist/reactivity.cjs.js:272:19)"
+      },
+      "checks": [
+        {
+          "name": "role=combobox",
+          "pass": true,
+          "detail": {}
+        },
+        {
+          "name": "typing finds Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 1,
+            "texts": [
+              "Banana"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus stays on input",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox",
+        "listbox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "reka-combobox",
+      "lib": "reka",
+      "kind": "combobox",
+      "ssr": {
+        "ok": true,
+        "bytes": 497,
+        "gzip": 252,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=combobox",
+          "pass": true,
+          "detail": {}
+        },
+        {
+          "name": "typing finds Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 1,
+            "texts": [
+              "Banana"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus stays on input",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox"
+      ],
+      "errors": []
+    },
+    {
+      "name": "sdk-combobox",
+      "lib": "sdk",
+      "kind": "combobox",
+      "ssr": {
+        "ok": true,
+        "bytes": 716,
+        "gzip": 388,
+        "hasPanel": false,
+        "hasDialog": false,
+        "hasOption": false,
+        "hasTab": false,
+        "hasApple": false
+      },
+      "checks": [
+        {
+          "name": "role=combobox",
+          "pass": true,
+          "detail": {}
+        },
+        {
+          "name": "typing finds Banana",
+          "pass": true,
+          "detail": {
+            "text": "Banana",
+            "count": 1,
+            "texts": [
+              "Banana"
+            ],
+            "expanded": "true"
+          }
+        },
+        {
+          "name": "Escape closes",
+          "pass": true,
+          "detail": {
+            "text": "",
+            "count": 0,
+            "texts": [],
+            "expanded": "false"
+          }
+        },
+        {
+          "name": "focus stays on input",
+          "pass": true,
+          "detail": {
+            "back": true
+          }
+        }
+      ],
+      "roles": [
+        "combobox"
+      ],
+      "errors": []
+    }
+  ]
+}
